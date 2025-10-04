@@ -1,0 +1,10 @@
+*.parquet
+*.csv
+*.html
+*.xls
+*.xlsx
+venv/
+.venv/
+pycache*
+
+
